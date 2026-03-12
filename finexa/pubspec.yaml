@@ -1,0 +1,39 @@
+name: finexa
+description: Expense Tracker with Firebase CRUD and Profile
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  image_picker: ^1.2.1
+
+  # Firebase
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  firebase_auth: ^6.1.2
+  firebase_storage: ^13.0.4
+  firebase_database: ^12.1.0
+
+  # State & utils
+  provider: ^6.0.5
+  intl: ^0.20.2
+  uuid: ^4.5.2
+
+  # Chart
+  fl_chart: ^1.1.1
+
+  # UI
+  google_fonts: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
